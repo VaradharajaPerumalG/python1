@@ -1,6 +1,5 @@
-##numbers = [1, 2, 3, 4]
-##
-##squared = map(lambda x: x*x, numbers)
-##print(tuple(squared))
 import functools as ft
-ft.partial()
+
+numbers = [1, 2, 3, 4]
+added = ft.reduce(lambda x, y:x + y, numbers)
+print(added)
