@@ -1,5 +1,5 @@
-import functools as ft
+from functools import reduce
 
 numbers = [1, 2, 3, 4]
-added = ft.reduce(lambda x, y:x + y, numbers)
+added = reduce(lambda x, y:x + y, numbers)
 print(added)
